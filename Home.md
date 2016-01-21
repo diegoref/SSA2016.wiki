@@ -243,6 +243,7 @@ Diego Reforgiato Recupero is an Associate Professor at the University of Cagliar
 * Aldo Gangemi, University of Paris13 and CNR (France and Italy)
 * Valentina Presutti, CNR (Italy)
 * Malvina Nissim, University of Bologna (Italy)
+* Erik Cambria, Nanyang Technological University (SG)
 * Giuseppe Di Fabbrizio, Amazon Inc. (USA)
 * Hassan Saif, Open University (UK)
 * Rada Mihalcea, University of North Texas (USA)
