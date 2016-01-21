@@ -30,7 +30,7 @@ A call for contributions will be prepared according to ESWC challenge track guid
 
 4. If accepted, the authors will have the possibility to present a poster and a demo advertising their work or networking during a dedicated session.
 
-Papers are submitted in PDF format via the [challenge's EasyChair submission pages](to add easychair address of the challenge). 
+Papers are submitted in PDF format via the challenge's EasyChair submission pages (to add the URL XXXX). 
 
 ### Possible Important Dates
 * **March 11, 2016, 23:59 (Hawaii time)**: Submissions due
@@ -54,7 +54,9 @@ The output format for such a task is the following:
 <Sentences>
     <sentence id="apparel_0">
         <text>
-            GOOD LOOKING KICKS IF YOUR KICKIN IT OLD SCHOOL LIKE ME. AND COMFORTABLE. AND RELATIVELY CHEAP. I’LL ALWAYS KEEP A PAIR OF STAN SMITH’S AROUND FOR WEEKENDS
+            GOOD LOOKING KICKS IF YOUR KICKIN IT OLD SCHOOL LIKE ME. AND COMFORTABLE. 
+            AND RELATIVELY CHEAP. I’LL ALWAYS KEEP A PAIR OF STAN SMITH’S 
+            AROUND FOR WEEKENDS
         </text>
         <polarity>
         positive
@@ -202,7 +204,8 @@ The output format for such a task is the following:
     <sentence id="348:0">
         <text>Tom is happy that the President and the VicePresident were condemned.</text>
         <Sentilonet>
-            <opinion targetverb="were condemned" verbrole="Theme" roleobject="President" polarity="negative"/>
+            <opinion targetverb="were condemned" verbrole="Theme" 
+                     roleobject="President" polarity="negative"/>
             <opinion targetverb="were condemned" verbrole="Theme"
             roleobject="VicePresident" polarity="negative"/>
         </Sentilonet>
