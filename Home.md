@@ -27,9 +27,9 @@ First step:
 * Paper (max 4 pages): containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, how the semantics has been employed and which tasks the system addresses. 
 
 Second step (for accepted systems only):
-1 Paper (max 15 pages): full description of the submitted system.
-1 Web Access: applications should be either accessible via the web or downloadable. If an application is not publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
-1 If accepted, the authors will have the possibility to present a poster and a demo advertising their work in a dedicated networking session.
+* Paper (max 15 pages): full description of the submitted system.
+* Web Access: applications should be either accessible via the web or downloadable. If an application is not publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
+* If accepted, the authors will have the possibility to present a poster and a demo advertising their work in a dedicated networking session.
 
 * Papers must comply with the LNCS style
 * Papers are submitted in PDF format via the workshop’s EasyChair submission pages.
