@@ -8,3 +8,6 @@
 
 [Call for contribution](https://github.com/diegoref/SSA2016/wiki#call-for-contributions-essentials)
 
+[Challenge Criteria](https://github.com/diegoref/SSA2016/wiki#challenge-criteria)
+
+[Challenge Criteria](https://github.com/diegoref/SSA2016/wiki#challenge-criteria)
