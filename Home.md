@@ -19,23 +19,29 @@ Understanding the semantics of a sentence offers an exciting research opportunit
 By relying on large semantic knowledge bases and Semantic Web best practices and techniques, fine-grained sentiment analysis steps away from blind use of keywords, simple statistical analysis based on syntactical rules, but rather relies on the implicit features associated with natural language concepts. Unlike purely syntactical techniques, semantic sentiment analysis approaches are able to detect also sentiments that are implicitly expressed within the text.
 
 
-### Call for contributions: essentials
-A call for contributions will be prepared according to ESWC challenge track guidelines. It will require participant to submit their system as well as a paper describing their approach, which will undergo a peer-review process. Submissions must include:
+### Submissions
+Two steps submission
 
+First step:
 1. Abstract: no more than 200 words.
+2. Paper (max 4 pages): containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, how the semantics has been employed and which tasks the system addresses. 
 
-2. Paper: containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, how the semantics has been employed and which tasks the system addresses. The paper should be up to 8 pages length.
+Second step (for accepted systems only):
+1. Paper (max 15 pages): full description of the submitted system.
+2. Web Access: applications should be either accessible via the web or downloadable. If an application is not publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
+3. If accepted, the authors will have the possibility to present a poster and a demo advertising their work in a dedicated networking session.
 
-3. Web Access: applications should be either accessible via the web or downloadable. If an application is not publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
+* Papers must comply with the LNCS style
+* Papers are submitted in PDF format via the workshop’s EasyChair submission pages.
+* Accepted papers will be published by Springer.
+* Extended versions of best system will be invite to journal special issues.
+* All the participants are invited to submit a paper containing the research aspects of their systems to the ESWC 2016 Workshop on Emotions, Modality, Sentiment Analysis and the Semantic Web (http://www.maurodragoni.com/research/opinionmining/events/)
 
-4. If accepted, the authors will have the possibility to present a poster and a demo advertising their work or networking during a dedicated session.
-
-Papers are submitted in PDF format via the challenge's EasyChair submission pages (to add the URL XXXX). 
-
-### Possible Important Dates
-* **Friday March 11th, 2016, 23:59 (Hawaii time)**: Challenge papers submissions deadline
-* **Tuesday April 5th, 2016, 23:59 (Hawaii time)**: Notification
-* **Friday April 15th, 2016, 23:59 (Hawaii time)**: Test data published
+### Important Dates
+* **Friday March 11th, 2016, 23:59 (CET)**: First step submission
+* **Friday March 25th, 2016, 23:59 (CET)**: Notification of acceptance
+* **Friday April 29th, 2016, 23:59 (CET)**: Second step submission
+* **Friday May 20th, 2016, 23:59 (CET)**: Test data published
 * **Sunday May 29 - June 2, 2016**: The Challenge takes place at ESWC-16
 
 ### Challenge Criteria
