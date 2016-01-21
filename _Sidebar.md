@@ -23,3 +23,7 @@
 [Judging and Prizes] (https://github.com/diegoref/SSA2016/wiki#judging-and-prizes)
 
 [Organizers] (https://github.com/diegoref/SSA2016/wiki#organizers)
+
+[Program Committee] (https://github.com/diegoref/SSA2016/wiki#program-committee)
+
+[Mailing list] (https://github.com/diegoref/SSA2016/wiki#mailing-list)
