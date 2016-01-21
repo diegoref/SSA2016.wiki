@@ -10,4 +10,12 @@
 
 [Challenge Criteria](https://github.com/diegoref/SSA2016/wiki#challenge-criteria)
 
-[Challenge Criteria](https://github.com/diegoref/SSA2016/wiki#challenge-criteria)
+[Task1](https://github.com/diegoref/SSA2016/wiki#task-1-1)
+
+[Task2](https://github.com/diegoref/SSA2016/wiki#task-2-1)
+
+[Task3](https://github.com/diegoref/SSA2016/wiki#task-3-1)
+
+[Task4](https://github.com/diegoref/SSA2016/wiki#task-4-1)
+
+[Task5](https://github.com/diegoref/SSA2016/wiki#task-5-1)
