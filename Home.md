@@ -267,4 +267,4 @@ Diego Reforgiato Recupero is an Associate Professor at the Department of Mathema
 
 ### MAILING LIST
 To ask questions and information please join our Google Group (https://groups.google.com/forum/#!forum/semantic-sentiment-analysis).
-After you join the group, you can post messages to the topic "ESWC2016 Fine-Grained Sentiment Analysis Challenge"
+After you join the group, you can post messages to the topic "_ESWC2016 Fine-Grained Sentiment Analysis Challenge_"
