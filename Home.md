@@ -28,8 +28,8 @@ First step:
 
 Second step (for accepted systems only):
 1 Paper (max 15 pages): full description of the submitted system.
-2 Web Access: applications should be either accessible via the web or downloadable. If an application is not publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
-3 If accepted, the authors will have the possibility to present a poster and a demo advertising their work in a dedicated networking session.
+1 Web Access: applications should be either accessible via the web or downloadable. If an application is not publicly accessible, password must be provided for reviewers. A short set of instructions on how to use the application should be provided as well.
+1 If accepted, the authors will have the possibility to present a poster and a demo advertising their work in a dedicated networking session.
 
 * Papers must comply with the LNCS style
 * Papers are submitted in PDF format via the workshop’s EasyChair submission pages.
