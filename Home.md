@@ -23,8 +23,8 @@ By relying on large semantic knowledge bases and Semantic Web best practices and
 Two steps submission
 
 First step:
-1    Abstract: no more than 200 words.
-2    Paper (max 4 pages): containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, how the semantics has been employed and which tasks the system addresses. 
+* Abstract: no more than 200 words.
+* Paper (max 4 pages): containing the details of the system, including why the system is innovative, which features or functions the system provides, what design choices were made and what lessons were learned, how the semantics has been employed and which tasks the system addresses. 
 
 Second step (for accepted systems only):
 1 Paper (max 15 pages): full description of the submitted system.
