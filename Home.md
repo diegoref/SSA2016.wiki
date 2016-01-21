@@ -35,7 +35,7 @@ Papers are submitted in PDF format via the [challenge's EasyChair submission pag
 ### Possible Important Dates
 * **March 11, 2016, 23:59 (Hawaii time)**: Submissions due
 * **April 5, 2016, 23:59 (Hawaii time)**: Notification
-* **May 31 - June 4, 2016**: The Challenge takes place at ESWC-16
+* **May 29 - June 2, 2016**: The Challenge takes place at ESWC-16
 
 ### Challenge Criteria
 This challenge focuses on the introduction, presentation, development and discussion of novel approaches to semantic sentiment analysis. Participants will have to design a semantic opinion-mining engine that exploits Semantic Web knowledge bases, e.g., ontologies, DBpedia, etc., to perform multi-domain sentiment analysis. The main motivation for this challenge is to go beyond a mere word-level analysis of natural language text and provide novel semantic tools and techniques that allow a more efficient passage from (unstructured) natural language to (structured) machine-processable data in potentially any domain.
