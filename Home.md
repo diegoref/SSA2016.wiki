@@ -1,4 +1,4 @@
-… co-located with: <a href="http://2015.eswc-conferences.org">Extended Semantic Web Conference 2016</a>
+… co-located with: <a href="http://2016.eswc-conferences.org">Extended Semantic Web Conference 2016</a>
 
 … sponsored by: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.springer.com/"><img src="http://www.springer.com/spcom/sites/sgw/images/logo.png" width="200px" title="Sponsored by Springer" alt="Sponsored by Springer"/></a>
 
