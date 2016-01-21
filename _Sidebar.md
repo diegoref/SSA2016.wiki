@@ -5,7 +5,7 @@
 * [Call for contribution](https://github.com/diegoref/SSA2016/wiki#call-for-contributions-essentials)
 * [Challenge Criteria](https://github.com/diegoref/SSA2016/wiki#challenge-criteria)
 * [Tasks](https://github.com/diegoref/SSA2016/wiki#tasks)
-    * [Task1](https://github.com/diegoref/SSA2016/wiki#task-1)
+    * [Task1](https://github.com/diegoref/SSA2016/wiki#task-1-polarity-detection)
     * [Task2](https://github.com/diegoref/SSA2016/wiki#task-2)
     * [Task3](https://github.com/diegoref/SSA2016/wiki#task-3-1)
     * [Task4](https://github.com/diegoref/SSA2016/wiki#task-4)
