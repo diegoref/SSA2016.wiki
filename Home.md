@@ -35,7 +35,7 @@ Please note that:
 * Papers must comply with the LNCS style
 * Papers are submitted in PDF format via the workshop’s EasyChair submission pages.
 * Accepted papers will be published by Springer.
-* Extended versions of best system will be invite to journal special issues.
+* Extended versions of best systems will be invited to journal special issues.
 * All the participants are invited to submit a paper containing the research aspects of their systems to the ESWC 2016 Workshop on Emotions, Modality, Sentiment Analysis and the Semantic Web (http://www.maurodragoni.com/research/opinionmining/events/)
 
 ### Important Dates
