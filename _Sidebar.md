@@ -1,0 +1,1 @@
+[NEWS](https://github.com/diegoref/SSA2016/wiki#news)
