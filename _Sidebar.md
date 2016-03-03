@@ -2,7 +2,6 @@
 * [Background](https://github.com/diegoref/SSA2016/wiki#background-and-relevance-for-the-semantic-web-community)
 * [Submissions](https://github.com/diegoref/SSA2016/wiki#submissions)
 * [Important Dates](https://github.com/diegoref/SSA2016/wiki#important-dates)
-* [Call for contribution](https://github.com/diegoref/SSA2016/wiki#call-for-contributions-essentials)
 * [Challenge Criteria](https://github.com/diegoref/SSA2016/wiki#challenge-criteria)
 * [Tasks](https://github.com/diegoref/SSA2016/wiki#tasks)
     * [Task1](https://github.com/diegoref/SSA2016/wiki#task-1-polarity-detection)
