@@ -39,7 +39,7 @@ Please note that:
 * All the participants are invited to submit a paper containing the research aspects of their systems to the ESWC 2016 Workshop on Emotions, Modality, Sentiment Analysis and the Semantic Web (http://www.maurodragoni.com/research/opinionmining/events/)
 
 ### Important Dates
-* **Friday March 11th, 2016, 23:59 (CET)**: First step submission
+* **Friday March 18th, 2016, 23:59 (CET)**: First step submission
 * **Friday March 25th, 2016, 23:59 (CET)**: Notification of acceptance
 * **Friday April 29th, 2016, 23:59 (CET)**: Second step submission
 * **Friday May 20th, 2016, 23:59 (CET)**: Test data published
