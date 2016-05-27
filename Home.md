@@ -4,6 +4,8 @@
 
 
 ## News ##
+**Test set can be downloaded from http://www.maurodragoni.com/research/opinionmining/datasets/challenge2016/eswc2016_ssa_challenge_testset.zip**
+
 **The Challenge is open! Please subscribe to [the mailing list](#mailing-list) to be kept up to date.**
 
 The ESWC-16 Challenge on Semantic Sentiment Analysis is open to everyone from industry and academia working within the sentiment analysis area. 
